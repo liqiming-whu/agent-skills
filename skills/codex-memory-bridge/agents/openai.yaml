@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex 记忆桥"
+  short_description: "整理本地记忆，按需导入 ChatGPT 或增量备份到独立私有仓库"
+  default_prompt: "用 $codex-memory-bridge 预览本地记忆变更，只展示脱敏候选，暂不上传。"
+policy:
+  allow_implicit_invocation: false
