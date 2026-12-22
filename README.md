@@ -7,6 +7,7 @@
 | Skill | 用途 |
 |---|---|
 | [de-astra](skills/de-astra/) | 把 gpt-6-astra 风格的科研文稿、文献报告和技术文档改成自然的科研表达：替换软件工程黑话，合并堆叠的防御性否定，领域惯用英文术语（如 track、call peak、reads）保留原文。 |
+| [bioinfo-lab-report](skills/bioinfo-lab-report/) | 配合 `de-astra` 起草或改写生信实验报告与实验日报：极简少字，标题用逗号连接的“做了什么，做了什么”平实句式，校准生信记录的中英文用词边界（如保留 repeats、z score、cluster、guide、isoform、workflow、normalize、track、footprint，保留中文粗线期/圆形精子细胞/比对，去掉评估/口径/复核等公文词；不用于学位大论文正文）。 |
 | [astra-generator](skills/astra-generator/) | de-astra 的逆向版，娱乐向：把正常的中英文表达改写成 gpt-6-astra 腔（工程黑话、堆叠的防御性否定、流程罗列），分轻度、中度、满级三档，用于整蛊、玩梗和礼貌地反驳网友。 |
 | [codex-memory-bridge](skills/codex-memory-bridge/) | 整理 Codex 新旧两套本地记忆，导出适合 ChatGPT Work 的长期偏好，按设备增量备份脱敏摘要到个人私有 GitHub 仓库。 |
 
